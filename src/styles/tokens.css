@@ -1,0 +1,45 @@
+:root {
+  /* Civic public-safety palette (5 core tokens) */
+  --paper: #ffffff;
+  --slate-tint: #f3f6f9;
+  --ink: #102030;
+  --cobalt: #175082;
+  --rule: #d6dee6;
+
+  /* Derived neutral shades */
+  --ink-secondary: #3f5062;
+  --ink-muted: #5b6d80;
+  --rule-strong: #9fb0c2;
+  --ink-on-accent: #ffffff;
+  --cobalt-hover: #113e66;
+
+  /* Semantic risk tones (used only for real findings) */
+  --risk-low: #17664a;
+  --risk-guarded: #4f631f;
+  --risk-elevated: #8f5200;
+  --risk-high: #b23a18;
+  --risk-critical: #9e1c28;
+  --danger-tint: #fdf3f3;
+  --safe-tint: #eef7f3;
+
+  /* Soft inline marker highlights */
+  --mark-urgency: #fde68a;
+  --mark-authority: #dbeafe;
+  --mark-fear: #fecdd3;
+  --mark-secrecy: #f5d0d6;
+  --mark-greed: #e7efc5;
+  --mark-advance_fee: #fed7aa;
+  --mark-emotional: #fce7f3;
+  --mark-technical_trap: #ccfbf1;
+
+  /* Typefaces */
+  --font-sans: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Scale & spacing */
+  --max-w: 720px;
+  --radius: 6px;
+  --radius-sm: 4px;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --dur: 160ms;
+}
