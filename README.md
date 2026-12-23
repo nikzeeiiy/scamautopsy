@@ -1,5 +1,7 @@
 # ScamAutopsy
 
+![ScamAutopsy — Open-source scam message checker highlighting Urgency, Fear, and Fake link markers](docs/banner.jpg)
+
 **A local-first, privacy-first forensic X-ray for scam messages, phishing URLs, and social engineering attacks.**
 
 Instead of returning an opaque "scam / not scam" badge, ScamAutopsy dissects suspicious SMS, WhatsApp, email, social media, and call-script messages directly in your browser or terminal—highlighting the exact psychological manipulation tactics being used, analyzing URLs mathematically, redacting personal data before sharing, and generating jurisdiction-aware incident reports.
